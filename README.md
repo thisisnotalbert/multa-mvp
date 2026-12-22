@@ -1,19 +1,11 @@
 # multa-mvp
 
-Independent traffic-fine monitoring and reminder MVP for Argentina.
+Propuesta independiente para ayudar a organizar información sobre multas de tránsito en Argentina. El servicio y el piloto aún no están disponibles; no existe un verificador de multas ni alertas activas. No hay afiliación con Multabot.
 
-Check fines by plate / DNI / CUIT, get deadline alerts before recargos hit,
-and a plain-language next step for each fine.
+## Ver y probar
 
-> This is an independent project. It is **not** affiliated with, endorsed
-> by, or built from the source of Multabot or multabot.com.ar.
+Abrí `index.html` en un navegador. Para ejecutar las pruebas: `python3 -m unittest discover -s tests`.
 
-## Status
+## Contacto
 
-Sprint 1 — discovery and MVP. See the sprint registry in the builder
-workspace for evidence and MVP-or-kill criteria.
-
-## Stack
-
-To be chosen by the first sprint plan (default bias: small, boring,
-free-tier deployable).
+Para expresar interés en el piloto, usá el enlace de GitHub en la página. Los mensajes son públicos: no compartas datos personales.
