@@ -12,6 +12,10 @@
     section { background: white; border-radius: 1rem; padding: 1.5rem; margin: 2rem 0; }
     a.button { display: inline-block; background: #165fc5; color: white; padding: .9rem 1.2rem; border-radius: .5rem; font-weight: 700; }
     a:focus-visible { outline: 3px solid #e19a00; outline-offset: 4px; }
+    table { width:100%; border-collapse:collapse; font-size:.95rem; }
+    th,td { border-bottom:1px solid #ccd6e2; padding:.65rem; text-align:left; }
+    caption { padding:.65rem; font-weight:bold; }
+    section { overflow-x:auto; }
   </style>
 </head>
 <body><main>
@@ -21,6 +25,20 @@
   <section aria-labelledby="propuesta"><h2 id="propuesta">La idea</h2>
     <p>En un futuro, nos gustaría facilitar la consulta de infracciones, recordar vencimientos y explicar posibles próximos pasos en lenguaje claro. Son objetivos de la propuesta, no funciones disponibles hoy.</p>
     <p>No existe todavía un verificador de multas ni alertas activas. No somos un organismo oficial ni estamos afiliados a Multabot.</p>
+  </section>
+  <section aria-labelledby="planilla"><h2 id="planilla">Probá la planilla sin registrarte</h2>
+    <p>Copiá la tabla en una planilla local. Cambiá el estado de una fila después de simular una revisión y ordená las filas por fecha para ver qué se revisó primero.</p>
+    <p>Usá solo datos ficticios. Las fechas corresponden a revisiones internas del ejemplo.</p>
+    <table>
+      <caption>Registro ficticio de revisiones de flota</caption>
+      <thead>
+        <tr><th scope="col">Responsable</th><th scope="col">Jurisdicción</th><th scope="col">Fecha de revisión</th><th scope="col">Estado</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Equipo A</td><td>Córdoba</td><td><time datetime="2026-03-10">10/03/2026</time></td><td>Revisado</td></tr>
+        <tr><td>Equipo B</td><td>Santa Fe</td><td><time datetime="2026-03-12">12/03/2026</time></td><td>Requiere seguimiento</td></tr>
+      </tbody>
+    </table>
   </section>
   <section aria-labelledby="piloto"><h2 id="piloto">Piloto futuro para flotas pequeñas</h2>
     <p>Si gestionás una flota pequeña, contanos cómo controlás hoy los vencimientos entre jurisdicciones y qué parte del proceso te cuesta más. El piloto aún no está disponible y no hay fecha confirmada.</p>

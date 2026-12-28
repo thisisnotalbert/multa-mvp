@@ -9,3 +9,9 @@ Abrí `index.html` en un navegador. Para ejecutar las pruebas: `python3 -m unitt
 ## Contacto
 
 Para expresar interés en el piloto, usá el enlace de GitHub en la página. Los mensajes son públicos: no compartas datos personales.
+
+## Prueba sin registro
+
+[Probá la planilla ficticia](https://thisisnotalbert.github.io/multa-mvp/).
+Podés copiarla y cambiar los estados sin crear una cuenta. Para compartir una sugerencia
+en GitHub necesitás iniciar sesión. El mensaje será público. No incluyas datos personales.
