@@ -43,3 +43,18 @@ class FleetExampleTest(unittest.TestCase):
         self.assertEqual(sum(tag == 'td' for tag, _ in table.tags), 8)
         self.assertEqual(sum(tag == 'time' and 'datetime' in attrs
                              for tag, attrs in table.tags), 2)
+
+    def test_practice_steps_match_the_example_rows(self):
+        html = Path('index.html').read_text(encoding='utf-8')
+        table = ExampleTable()
+        table.feed(html)
+
+        self.assertIn('Copiá la tabla en una planilla local, con los encabezados y las dos filas.', html)
+        self.assertIn('en la fila del Equipo B, cambiá «Requiere seguimiento» por «Revisado».', html)
+        self.assertIn('La fila de Córdoba debería quedar primera.', html)
+        self.assertEqual(table.content[5:], [
+            'Equipo A', 'Córdoba', '10/03/2026', 'Revisado',
+            'Equipo B', 'Santa Fe', '12/03/2026', 'Requiere seguimiento',
+        ])
+        review_dates = [attrs['datetime'] for tag, attrs in table.tags if tag == 'time']
+        self.assertLess(review_dates[0], review_dates[1])
